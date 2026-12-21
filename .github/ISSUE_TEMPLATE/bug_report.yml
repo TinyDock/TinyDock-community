@@ -1,0 +1,66 @@
+name: Bug Report
+description: Report a crash, error, or unexpected container/app behavior
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **TinyDock**! Please fill out the details below.
+        **Privacy reminder:** Never include passwords, Bearer tokens, registry credentials, or private keys.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly and concisely.
+      placeholder: Example: Starting an Alpine container fails with exit code 1...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps so we can reproduce the behavior.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
+
+  - type: input
+    id: app-version
+    attributes:
+      label: TinyDock version
+      description: Check Settings → Resources & About → About TinyDock.
+      placeholder: e.g. v0.64.0
+    validations:
+      required: true
+
+  - type: input
+    id: android-device
+    attributes:
+      label: Android version & device ABI
+      description: Android version and architecture (e.g. Android 15, arm64-v8a).
+      placeholder: e.g. Android 15 / arm64-v8a
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots (optional)
+      description: Paste sanitized container/app logs or attach screenshots. Remove any private tokens or IPs.
+      render: shell
+    validations:
+      required: false
