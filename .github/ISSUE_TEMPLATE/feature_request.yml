@@ -1,0 +1,33 @@
+name: Feature Request / Improvement
+description: Suggest a new feature, Docker workflow, or UI refinement
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **TinyDock** even better? Tell us about it below!
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Feature or improvement
+      description: Clearly describe what you would like to see in TinyDock.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: How would this help your mobile Docker or Homelab workflow?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Additional context or examples (optional)
+      description: Add mockups, Docker CLI equivalents, or Compose examples if helpful.
+    validations:
+      required: false
