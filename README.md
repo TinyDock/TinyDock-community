@@ -1,5 +1,7 @@
 # 🐳 TinyDock — Rootless Docker & Homelab for Android
 
+[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.tinydock.app)
+
 Turn your Android smartphone or tablet into a **portable, rootless container host and Homelab** — no root access, no custom ROM, and no complex Linux setup required.
 
 **TinyDock** lets you pull OCI/Docker images, run Linux containers and multi-container Docker Compose stacks, inspect real-time telemetry, browse container files, and manage everything from your phone or a desktop browser.
